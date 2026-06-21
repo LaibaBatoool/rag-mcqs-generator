@@ -1,7 +1,7 @@
 # RAG-Based MCQ Generator
-An AI-powered quiz generator that uses Retrieval Augmented Generation (RAG) to create smart Multiple Choice Questions from your own documents — PDFs, DOCX files, URLs, or plain text.
+`An AI-powered quiz generator that uses Retrieval Augmented Generation (RAG) to create smart Multiple Choice Questions from your own documents — PDFs, DOCX files, URLs, or plain text.`
 
-Built with FastAPI · React · LangChain · ChromaDB · Groq LLM
+`Built with FastAPI · React · LangChain · ChromaDB · Groq LLM`
 
 # Features
 
